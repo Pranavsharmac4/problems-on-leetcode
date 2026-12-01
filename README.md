@@ -139,6 +139,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Phatom515/problems-on-leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -149,6 +150,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Phatom515/problems-on-leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -282,6 +284,7 @@
 | [0402-remove-k-digits](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0456-132-pattern](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0682-baseball-game](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0735-asteroid-collision/) | Medium |
