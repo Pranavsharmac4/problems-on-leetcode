@@ -281,6 +281,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +313,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -397,6 +399,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
