@@ -347,6 +347,7 @@
 | [0002-add-two-numbers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0029-divide-two-integers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0202-happy-number](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0202-happy-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0877-stone-game](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0877-stone-game/) | Medium |
@@ -636,4 +637,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
