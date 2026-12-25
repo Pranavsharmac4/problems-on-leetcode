@@ -164,6 +164,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Phatom515/problems-on-leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -175,6 +176,7 @@
 | [0112-path-sum](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0112-path-sum/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/Phatom515/problems-on-leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -350,6 +352,7 @@
 | [0319-bulb-switcher](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0877-stone-game](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0877-stone-game/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -533,6 +536,7 @@
 | [0029-divide-two-integers](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0260-single-number-iii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0645-set-mismatch](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0645-set-mismatch/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
