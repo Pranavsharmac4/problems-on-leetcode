@@ -82,6 +82,7 @@
 | [3876-construct-uniform-parity-array-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -452,6 +453,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
