@@ -125,6 +125,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0278-first-bad-version](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0456-132-pattern](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0456-132-pattern/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/1201-ugly-number-iii/) | Medium |
@@ -654,4 +655,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Pranavsharmac4/problems-on-leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
